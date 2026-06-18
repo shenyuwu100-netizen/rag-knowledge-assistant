@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-knowledge-assistant"
+version = "0.1.0"
+description = "A small from-scratch RAG-style knowledge assistant for an AI internship portfolio."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "shenyuwu100-netizen" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
